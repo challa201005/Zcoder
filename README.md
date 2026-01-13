@@ -5,7 +5,7 @@ A interactive coding community platform to practise and scale up your skills.
 ## Run Locally
 ### First clone the repo
 ```bash
-git clone https://github.com/praneethgarre/zcoder_.git
+git clone https://github.com/challa201005/Zcoder.git
 cd ZCoder
 ```
 
